@@ -1,4 +1,3 @@
-import sys
 import random
 
 def dados_gerar_sensor(x):
@@ -23,4 +22,5 @@ def main():
         print("-----------------------------------------")
 
 if __name__ == "__main__":
+
     main()
